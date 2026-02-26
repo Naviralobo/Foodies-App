@@ -1,3 +1,4 @@
+import Link from "next/link";
 import SubHeading from "./components/SubHeading";
 
 export default function Home() {
@@ -13,6 +14,12 @@ export default function Home() {
         Foodies is the perfect place to explore new culinary adventures and
         connect with fellow food enthusiasts.
       </p>
+      <Link
+        href="/meals"
+        className="mt-6 inline-block bg-(--primary-black) text-(--primary-white) px-6 py-3 rounded hover:bg-gray-800 transition-colors duration-300"
+      >
+        Explore Recipes
+      </Link>
     </main>
   );
 }
