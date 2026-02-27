@@ -1,4 +1,4 @@
-import SubHeading from "../components/SubHeading";
+import SubHeading from "../../components/SubHeading";
 
 export default function ContactUsPage() {
   return (

@@ -7,7 +7,9 @@ export default function RootLayout({ children }) {
       <body>
         <header className="bg-(--primary-black) text-(--primary-white) shadow-md px-4 ">
           <div className="flex justify-between items-center">
-            <h1 style={{ margin: 0 }}>Foodies</h1>
+            <Link href="/dashboard" className="text-2xl cursor-pointer">
+              Foodies
+            </Link>
             <nav
               style={{
                 padding: "1rem",
