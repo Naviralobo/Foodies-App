@@ -3,8 +3,9 @@ export default async function MealDetailPage({ params }) {
 
   return (
     <div className="p-4">
-      <h1 className="text-2xl font-bold mb-4">Meal Detail: {slug}</h1>
-      <p>This is the detail page for the meal with slug: {slug}</p>
+      <p>
+        You are viewing the recipe of: <span className="font-bold">{slug}</span>
+      </p>
     </div>
   );
 }

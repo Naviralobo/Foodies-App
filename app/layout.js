@@ -28,7 +28,7 @@ export default function RootLayout({ children }) {
             </nav>
           </div>
         </header>
-        <main className="h-[calc(100vh-120px)] overflow-y-auto px-4">
+        <main className="h-[calc(100vh-120px)] overflow-y-auto ">
           {children}
         </main>
         <footer className="bg-(--primary-black) text-(--primary-white) h-15 shadow-md flex items-center justify-center">
