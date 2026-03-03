@@ -1,5 +1,4 @@
-import Link from "next/link";
-import SubHeading from "../components/SubHeading";
+import LinkButton from "../components/LinkButton";
 
 export default function Home() {
   return (
@@ -10,18 +9,8 @@ export default function Home() {
         food lovers.
       </p>
       <div className="flex gap-3 justify-center ">
-        <Link
-          href="/meals"
-          className="mt-6 inline-block bg-(--primary-black) text-(--primary-white) px-6 py-5 rounded-xl w-50 hover:bg-gray-800 transition-colors duration-300"
-        >
-          Explore Recipes
-        </Link>
-        <Link
-          href="/about"
-          className="mt-6 inline-block bg-(--primary-black) text-(--primary-white) px-6 py-5 rounded-xl w-50 hover:bg-gray-800 transition-colors duration-300"
-        >
-          Learn More
-        </Link>
+        <LinkButton href="/meals">Explore Recipes</LinkButton>
+        <LinkButton href="/about">Learn More</LinkButton>        
       </div>
     </main>
   );

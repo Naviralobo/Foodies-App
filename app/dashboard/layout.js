@@ -18,7 +18,7 @@ export default function DashboardLayout({
         </div>
         <div className="gap-4 bg-red-50 p-4 rounded-3xl shadow">
           <h2 className="text-xl font-bold mb-2">Recent</h2>
-          <div>{recent}</div>
+          <div className="text-gray-600">{recent}</div>
         </div>
         <div className="text-2xl text-gray-600 bg-amber-100  p-10 rounded-3xl shadow flex items-center justify-center text-center">
           {children}
