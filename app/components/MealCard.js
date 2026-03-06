@@ -5,7 +5,7 @@ export default function MealCard({ meal }) {
   const { title, likes, description, image, category } = meal;
   return (
     <Link
-      href={`/meals/${meal.slug}`}
+      href={`/meals/${meal.id}`}
       className="border rounded-lg overflow-hidden shadow-md 
                 hover:shadow-lg transition-all duration-300 
                 hover:-translate-y-1 flex flex-col h-full cursor-pointer"
